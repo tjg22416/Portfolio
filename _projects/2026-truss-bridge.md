@@ -38,7 +38,9 @@ The Ithaca community needs a lightweight pedestrian bridge across a 12 m gorge. 
 
 The load travels from the deck to the floor beams to the trusses. Spreading the 30 kN over the deck gives
 
-$$q = \frac{W}{L\,b} = \frac{30\text{ kN}}{(12\text{ m})(2\text{ m})} = 1.25\text{ kN/m}^2, \qquad w_d = q\,b = 2.5\text{ kN/m}$$
+$$q = \frac{W}{L\,b} = \frac{30\text{ kN}}{(12\text{ m})(2\text{ m})} = 1.25\text{ kN/m}^2$$
+
+$$w_d = q\,b = 2.5\text{ kN/m}$$
 
 ![Plan view of deck panels on floor beams between the two trusses]({{ "/assets/images/truss-load-path.jpg" | relative_url }})
 
@@ -183,15 +185,15 @@ Using $$m = \rho A L$$:
 | Max deflection | 18.1 mm ≤ 25 mm |
 | Rigid and determinate | m + r = 24 = 2j |
 
-## Recommendations
-
-- **Connections:** welding 6061-T6 greatly reduces its strength near the weld, so the joints should be bolted gusset plates, or the members would need to be re-checked at the reduced strength.
-- **Top lateral bracing:** the $$L_e = L$$ assumption depends on bracing between the top chords. At h = 2.0 m, that bracing sits at about head height, so a real bridge may need to trade some weight for a taller truss and better headroom.
-- **Margin:** the end posts govern at FS = 2.11. Bumping them up one tube size would add margin for little extra weight.
-
 ## Supporting Work
 
 - [Full hand calculations (PDF)]({{ "/assets/files/truss-hand-calcs.pdf" | relative_url }})
 - [Geometry comparison spreadsheet (Excel)]({{ "/assets/files/truss-geometry-comparison.xlsx" | relative_url }})
+
+<style>
+  .project table { display: block; overflow-x: auto; }
+  .project th, .project td { white-space: nowrap; }
+  mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+</style>
 
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
